@@ -27,21 +27,21 @@ function renderChart() {
 
   chart ??= echarts.init(chartRef.value)
   chart.setOption({
-    color: ['#2ee6ff', '#ffd166'],
+    color: ['#8ea7b3', '#c4b483'],
     grid: { left: 42, right: 18, top: 34, bottom: 28 },
     tooltip: { trigger: 'axis' },
-    legend: { top: 0, right: 0, textStyle: { color: '#a9c6dc' } },
+    legend: { top: 0, right: 0, textStyle: { color: '#8a8073' } },
     xAxis: {
       type: 'category',
       boundaryGap: false,
       data: props.data.map((item) => item.time),
-      axisLine: { lineStyle: { color: '#24485e' } },
-      axisLabel: { color: '#9bb9cc' },
+      axisLine: { lineStyle: { color: '#bdb3a4' } },
+      axisLabel: { color: '#8a8073' },
     },
     yAxis: {
       type: 'value',
-      splitLine: { lineStyle: { color: 'rgba(92, 170, 210, 0.16)' } },
-      axisLabel: { color: '#9bb9cc' },
+      splitLine: { lineStyle: { color: 'rgba(120, 110, 96, 0.14)' } },
+      axisLabel: { color: '#8a8073' },
     },
     series: [
       {
@@ -49,7 +49,7 @@ function renderChart() {
         type: 'line',
         smooth: true,
         symbol: 'circle',
-        areaStyle: { color: 'rgba(46, 230, 255, 0.14)' },
+        areaStyle: { color: 'rgba(142, 167, 179, 0.16)' },
         data: props.data.map((item) => item.visits),
       },
       {

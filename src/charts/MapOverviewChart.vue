@@ -30,7 +30,7 @@ function renderChart() {
     .map((node) => ({
       source: '如意中枢',
       target: node.name,
-      lineStyle: { color: 'rgba(46, 230, 255, 0.36)', width: 2 },
+      lineStyle: { color: 'rgba(142, 167, 179, 0.36)', width: 2 },
     }))
 
   chart ??= echarts.init(chartRef.value)
@@ -45,7 +45,7 @@ function renderChart() {
         layout: 'none',
         roam: false,
         symbolSize: (value: number[]) => Math.max(24, value[2] / 2),
-        label: { show: true, color: '#e8fbff', fontWeight: 600 },
+        label: { show: true, color: '#574f45', fontWeight: 600 },
         edgeSymbol: ['none', 'arrow'],
         edgeSymbolSize: [0, 8],
         data: props.data.map((node) => ({
@@ -53,9 +53,9 @@ function renderChart() {
           value: [node.x, node.y, node.value],
           itemStyle: {
             color:
-              node.level === 'core' ? '#f9d85e' : node.level === 'hot' ? '#2ee6ff' : '#47d16c',
+              node.level === 'core' ? '#c4b483' : node.level === 'hot' ? '#8ea7b3' : '#9aab8e',
             shadowBlur: 22,
-            shadowColor: 'rgba(46, 230, 255, 0.45)',
+            shadowColor: 'rgba(142, 167, 179, 0.4)',
           },
         })),
         links,
@@ -69,7 +69,7 @@ function renderChart() {
         data: props.data
           .filter((node) => node.level !== 'core')
           .map((node) => [node.x, node.y, node.value]),
-        itemStyle: { color: '#2ee6ff' },
+        itemStyle: { color: '#8ea7b3' },
       },
     ],
   })

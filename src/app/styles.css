@@ -1,24 +1,24 @@
 :root {
-  color: #eaf9ff;
-  background: #030b18;
+  color: #574f45;
+  background: #e7e1d8;
   font-family: Inter, 'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif;
   font-synthesis: none;
   text-rendering: optimizelegibility;
   -webkit-font-smoothing: antialiased;
 
-  --bg: #030b18;
-  --panel: rgb(5 22 44 / 82%);
-  --panel-strong: rgb(9 44 74 / 88%);
-  --border: rgb(102 217 255 / 28%);
-  --cyan: #45d9ff;
-  --blue: #2f75ff;
-  --green: #56f0c0;
-  --yellow: #f4c96b;
-  --red: #ff6b7a;
-  --jade: #78ead6;
-  --gold: #f4c96b;
-  --text: #eaf9ff;
-  --muted: #91b3ca;
+  --bg: #e7e1d8;
+  --panel: rgb(247 243 237 / 66%);
+  --panel-strong: rgb(240 235 227 / 82%);
+  --border: rgb(120 110 96 / 30%);
+  --cyan: #8ea7b3;
+  --blue: #8ea7b3;
+  --green: #9aab8e;
+  --yellow: #c4b483;
+  --red: #b5776f;
+  --jade: #889e96;
+  --gold: #c4b483;
+  --text: #574f45;
+  --muted: #8a8073;
 }
 
 * {
@@ -37,9 +37,9 @@ body,
 body {
   min-width: 320px;
   background:
-    linear-gradient(145deg, rgb(6 20 45 / 92%) 0%, rgb(3 11 24 / 96%) 48%, #061323 100%),
-    radial-gradient(circle at 17% 14%, rgb(69 217 255 / 18%), transparent 26%),
-    radial-gradient(circle at 78% 20%, rgb(86 240 192 / 10%), transparent 24%);
+    linear-gradient(145deg, rgb(233 227 218 / 95%) 0%, rgb(214 205 191 / 97%) 48%, #ddd4c6 100%),
+    radial-gradient(circle at 17% 14%, rgb(192 143 139 / 18%), transparent 26%),
+    radial-gradient(circle at 78% 20%, rgb(142 167 179 / 14%), transparent 24%);
 }
 
 body::before {
@@ -48,9 +48,9 @@ body::before {
   pointer-events: none;
   content: '';
   background:
-    linear-gradient(rgb(69 217 255 / 4%) 1px, transparent 1px),
-    linear-gradient(90deg, rgb(69 217 255 / 4%) 1px, transparent 1px),
-    radial-gradient(ellipse at 50% 118%, rgb(244 201 107 / 14%) 0 12%, transparent 42%);
+    linear-gradient(rgb(120 110 96 / 5%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(120 110 96 / 5%) 1px, transparent 1px),
+    radial-gradient(ellipse at 50% 118%, rgb(196 180 131 / 14%) 0 12%, transparent 42%);
   background-size:
     34px 34px,
     34px 34px,

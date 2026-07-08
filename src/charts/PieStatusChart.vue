@@ -27,13 +27,13 @@ function renderChart() {
 
   chart ??= echarts.init(chartRef.value)
   chart.setOption({
-    color: ['#2ee6ff', '#47d16c', '#f9d85e', '#ff7a90'],
+    color: ['#c08f8b', '#9aab8e', '#8ea7b3', '#c4b483'],
     tooltip: { trigger: 'item' },
     legend: {
       bottom: 0,
       itemWidth: 10,
       itemHeight: 10,
-      textStyle: { color: '#a9c6dc' },
+      textStyle: { color: '#8a8073' },
     },
     series: [
       {
@@ -41,8 +41,8 @@ function renderChart() {
         type: 'pie',
         radius: ['45%', '68%'],
         center: ['50%', '45%'],
-        label: { color: '#d6edf7', formatter: '{b}\n{d}%' },
-        labelLine: { lineStyle: { color: '#4f8eaa' } },
+        label: { color: '#574f45', formatter: '{b}\n{d}%' },
+        labelLine: { lineStyle: { color: '#b0a596' } },
         data: props.data,
       },
     ],

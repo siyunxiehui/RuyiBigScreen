@@ -27,21 +27,21 @@ function renderChart() {
 
   chart ??= echarts.init(chartRef.value)
   chart.setOption({
-    color: ['#2ee6ff'],
+    color: ['#8ea7b3'],
     radar: {
       center: ['50%', '54%'],
       radius: '68%',
       indicator: props.data.indicators,
-      axisName: { color: '#d6edf7' },
-      splitArea: { areaStyle: { color: ['rgba(46, 230, 255, 0.04)', 'transparent'] } },
-      axisLine: { lineStyle: { color: 'rgba(92, 170, 210, 0.28)' } },
-      splitLine: { lineStyle: { color: 'rgba(92, 170, 210, 0.2)' } },
+      axisName: { color: '#574f45' },
+      splitArea: { areaStyle: { color: ['rgba(142,167,179,0.06)', 'transparent'] } },
+      axisLine: { lineStyle: { color: 'rgba(120, 110, 96, 0.26)' } },
+      splitLine: { lineStyle: { color: 'rgba(120, 110, 96, 0.18)' } },
     },
     series: [
       {
         type: 'radar',
         data: [{ name: '能力指数', value: props.data.values }],
-        areaStyle: { color: 'rgba(46, 230, 255, 0.22)' },
+        areaStyle: { color: 'rgba(142, 167, 179, 0.24)' },
         lineStyle: { width: 2 },
         symbolSize: 5,
       },
